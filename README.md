@@ -188,6 +188,11 @@ let extracted = SamMask.extractObject(from: cgImage, masks: result.masks)
 // Returns a CGImage with transparent background — ready for copy/save/share
 ```
 
+## Projects using SAMKit
+
+- [LightLabel](https://github.com/pigeonmal/LightLabel) — a macOS app for preparing object-detection and instance-segmentation datasets. At v0.2.15 its Smart Polygon tool turns a click into a SAM2 Tiny mask through SAMKit's `Sam2Session` ([source](https://github.com/pigeonmal/LightLabel/blob/v0.2.15/LightLabel/AI/Inference.swift)).
+- [LaughPlayer](https://github.com/jonavison/Laugh-app-v2) — a macOS video player. At v0.9.5 it builds its image selection masks through SAMKit's `SamSession`, with the MobileSAM model from this repository's v1.0.0 release ([source](https://github.com/jonavison/Laugh-app-v2/blob/v0.9.5/Sources/LaughPlayer/MobileSAMSelectionProvider.swift), [model notes](https://github.com/jonavison/Laugh-app-v2/blob/v0.9.5/docs/selection-mobilesam.md)).
+
 ## Architecture
 
 ```
